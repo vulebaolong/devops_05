@@ -166,4 +166,5 @@ https://docs.ansible.com/projects/ansible/latest/getting_started/get_started_pla
 - run playbook
 ```bash
 ansible-playbook -i inventory.ini nginx.yaml
+ansible-playbook -i inventory.ini docker.yaml
 ```
